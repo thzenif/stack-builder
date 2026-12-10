@@ -1524,14 +1524,16 @@
         playTaskCompleteSound();
       }
 
-      function playRewardedAdAndRevive() {
+     function playRewardedAdAndRevive() {
         reviveOverlay.classList.add('hidden');
+        window.open('https://uplcm.com/4/12464169', '_blank');
         if (window.ytgame && window.ytgame.ads && typeof window.ytgame.ads.requestRewardedAd === 'function') {
           window.ytgame.ads.requestRewardedAd('revive-floor').then((earned) => {
             if (earned) reviveFromCurrentFloor();
             else finishGame(false);
           }).catch(() => finishGame(false));
           return;
+    
         }
         state = 'ad';
         adPlayerOverlay.classList.remove('hidden');
@@ -2828,5 +2830,6 @@
       };
     })();
   </script>
+  <script data-cfasync="false" src="https://bicea.org/14/e432c0528f45d22c4b2a61973456b0f9"></script>
 </body>
 </html>
